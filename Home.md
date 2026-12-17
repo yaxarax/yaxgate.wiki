@@ -22,5 +22,5 @@ Welcome to the documentation for **yaxgate**, a modular, strictly typed TypeScri
 
 - [Home](./Home)
 - [Architecture & Routing](./Architecture-and-Routing) _(planned)_
-- [Local Development & Workflow](./Local-Development-and-Workflow) _(planned)_
+- [Local Development & Workflow](./Local-Development-and-Workflow)
 - [Integer-as-a-Service](./Integer-as-a-Service) _(next feature module)_
