@@ -1,7 +1,7 @@
 ### Navigation
 
 - [Home](./Home)
-- [Architecture & Routing](./Architecture-and-Routing) _(planned)_
+- [Architecture & Routing](./Architecture-and-Routing)
 - [Local Development & Workflow](./Local-Development-and-Workflow)
 - [Integer-as-a-Service](./Integer-as-a-Service) _(next feature module)_
 
